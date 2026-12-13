@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Partha Pratim Dutta 👋
 
-<!--
-**parthapratimdutta346/parthapratimdutta346** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Enthusiast | Full-Stack Developer & AI/ML**  
+📍 Bhubaneswar, India
 
-Here are some ideas to get you started:
+I enjoy building practical full-stack web applications and end-to-end AI/ML systems—from predictive machine learning models and RAG pipelines to responsive frontend interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, JavaScript, TypeScript, Java, HTML5, CSS3
+- **Web & Frontend:** Node.js, Vite, Tailwind CSS, Streamlit
+- **AI / ML:** XGBoost, scikit-learn, RAG Pipelines, Predictive Modeling
+- **Tools:** Git, GitHub, Vercel
+
+---
+
+### 🚀 Featured Projects
+- **[AI-Observation-Planner](https://github.com/parthapratimdutta346/AI-Observation-Planner)** — Astronomy observation planner combining Skyfield ephemeris, weather data, ML quality prediction models, and RAG/IKS knowledge modules.
+- **[Student-Placement-Prediction](https://github.com/parthapratimdutta346/Student-Placement-Prediction)** — End-to-end ML system using XGBoost and feature preprocessing to predict student placement and academic performance.
+- **[Streamlit-app](https://github.com/parthapratimdutta346/Streamlit-app)** — Interactive Streamlit web app (*Student Outcome Predictor*) serving trained XGBoost predictions.
+- **[Soa-NSs](https://github.com/parthapratimdutta346/Soa-NSs)** — Modern web application built with Vite and Tailwind CSS ([Live](https://soanss.vercel.app)).
+- **[ECO](https://github.com/parthapratimdutta346/ECO)** — Lightweight static web project ([Live](https://eco-psi-swart.vercel.app)).
