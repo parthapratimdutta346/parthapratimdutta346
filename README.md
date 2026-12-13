@@ -20,4 +20,4 @@ I enjoy building practical full-stack web applications and end-to-end AI/ML syst
 - **[Student-Placement-Prediction](https://github.com/parthapratimdutta346/Student-Placement-Prediction)** — End-to-end ML system using XGBoost and feature preprocessing to predict student placement and academic performance.
 - **[Streamlit-app](https://github.com/parthapratimdutta346/Streamlit-app)** — Interactive Streamlit web app (*Student Outcome Predictor*) serving trained XGBoost predictions.
 - **[Soa-NSs](https://github.com/parthapratimdutta346/Soa-NSs)** — Modern web application built with Vite and Tailwind CSS ([Live](https://soanss.vercel.app)).
-- **[ECO](https://github.com/parthapratimdutta346/ECO)** — Lightweight static web project ([Live](https://eco-psi-swart.vercel.app)).
+- **[ECO](https://github.com/parthapratimdutta346/ECO)** — AI-powered civic photo verification, field team dispatch, and plant rewards platform ([Live](https://parthapratimdutta346.github.io/ECO/)).
