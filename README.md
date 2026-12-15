@@ -39,4 +39,4 @@
 - **[ECO](https://github.com/parthapratimdutta346/ECO)** — AI-powered civic photo verification, community validation, field team dispatch, and plant rewards platform ([Live](https://parthapratimdutta346.github.io/ECO/)).
 - **[Student-Placement-Prediction](https://github.com/parthapratimdutta346/Student-Placement-Prediction)** — End-to-end ML pipeline using XGBoost and scikit-learn preprocessing to predict student placement and academic performance.
 - **[Streamlit-app](https://github.com/parthapratimdutta346/Streamlit-app)** — Interactive Streamlit web app (*Student Outcome Predictor*) serving trained XGBoost predictions.
-- **[Soa-NSs](https://github.com/parthapratimdutta346/Soa-NSs)** — Modern web application built with JavaScript, Vite, and Tailwind CSS ([Live](https://soanss.vercel.app)).
+- **[Soa-NSs](https://github.com/parthapratimdutta346/Soa-NSs)** — Digital tribute & volunteer portal for SOA NSS featuring a 3D Three.js cloth flag, interactive 3D globe, and 9-unit stack-spread UI ([Live](https://parthapratimdutta346.github.io/Soa-NSs/)).
