@@ -130,7 +130,9 @@ GOAL     : Building end-to-end AI/ML systems and high-craft full-stack web apps.
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parthapratimdutta346&theme=tokyonight" width="340" alt="Repos Per Language" />
   <br />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=parthapratimdutta346&theme=tokyonight&utcOffset=5.5" width="340" alt="Productive Time" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthapratimdutta346&theme=tokyonight" width="340" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=parthapratimdutta346&theme=tokyonight" width="340" alt="Most Commit Language" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parthapratimdutta346&theme=tokyonight" width="684" alt="Profile Details" />
 </p>
 
 <br />
