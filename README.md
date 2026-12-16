@@ -1,21 +1,8 @@
-<div align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=parthapratimdutta346.parthapratimdutta346&right_color=10b981&left_text=Visitors" alt="Profile Visitors" />
-</div>
-
-<h1 align="center">Hi <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fb/512.gif" alt="👋" width="34" height="34">, I'm Partha Pratim Dutta</h1>
-<h3 align="center">Computer Science Enthusiast · Full-Stack Developer & AI/ML from India</h3>
-
-<p><img width="360" align="right" alt="developer workspace" src="./assets/workspace.svg" /></p>
-
-- 🔭 I’m currently building **LifeLens** & **AI Observation Planner**
-- 🌱 Exploring **Production AI/ML, RAG Systems & Full-Stack Architectures**
-- 👯 Looking to collaborate on **open-source AI tools and scalable web apps**
-- 💬 Ask me about **Python, React, PostgreSQL, XGBoost, and RAG**
-- 🚀 Live Apps: **[LifeLens (React + Postgres)](https://lifelens-ai-q07m.onrender.com/)** · **[AI Observation Planner](https://ai-observation-planner-fvbn6gdqzvkq5kjaleoqrw.streamlit.app/)** · **[EcoTrack AI](https://parthapratimdutta346.github.io/ECO/)** · **[SOA NSS](https://parthapratimdutta346.github.io/Soa-NSs/)**
-- 📍 Based in **Bhubaneswar, India**
-- ⚡ Fun fact: **Turning everyday data into ML predictions**
-
-<br clear="right" />
+<p align="center">
+  <a href="https://github.com/parthapratimdutta346">
+    <img src="./assets/banner.jpg" alt="Partha Pratim Dutta - Full-Stack & AI/ML Developer" width="100%" />
+  </a>
+</p>
 
 <h2 align="center">&lt; whoami &gt;</h2>
 
@@ -28,60 +15,92 @@
 
 USER     : Partha Pratim Dutta (@parthapratimdutta346)
 ROLE     : Computer Science Enthusiast | Full-Stack Developer & AI/ML
-STACK    : Python · React · TypeScript · PostgreSQL · XGBoost · scikit-learn · Three.js
+INTEREST : Production AI/ML, RAG Systems, Full-Stack Web Apps & Data Engineering
+GOAL     : Turning real-world problems into verified AI/ML and web applications.
 LOCATION : Bhubaneswar, India
-GOAL     : Building end-to-end AI/ML systems and high-craft full-stack web apps.
 ```
+
+<div align="right">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=parthapratimdutta346.parthapratimdutta346&right_color=10b981&left_text=Visitors" alt="Profile Visitors" />
+</div>
 
 ---
 
 <h2 align="center">&lt; tech_stack &gt;</h2>
 
+> **Programming Languages**
 <table align="center">
   <tr>
-    <td align="center" width="180"><strong>Languages</strong></td>
-    <td align="left">
-      <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python" alt="Python" width="40" height="40" /></a>&nbsp;
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="40" height="40" /></a>&nbsp;
-      <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="40" height="40" /></a>&nbsp;
-      <a href="https://www.java.com/" target="_blank"><img src="https://skillicons.dev/icons?i=java" alt="Java" width="40" height="40" /></a>&nbsp;
-      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="40" height="40" /></a>&nbsp;
-      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="40" height="40" /></a>
-    </td>
+    <td align="center" width="90"><a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="36" height="36" alt="Python" /></a></td>
+    <td align="center" width="90"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="36" height="36" alt="JavaScript" /></a></td>
+    <td align="center" width="90"><a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="36" height="36" alt="TypeScript" /></a></td>
+    <td align="center" width="90"><a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="36" height="36" alt="Java" /></a></td>
+    <td align="center" width="90"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="36" height="36" alt="HTML5" /></a></td>
+    <td align="center" width="90"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="36" height="36" alt="CSS3" /></a></td>
   </tr>
   <tr>
-    <td align="center"><strong>Frontend &amp; Web</strong></td>
-    <td align="left">
-      <a href="https://react.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=react" alt="React" width="40" height="40" /></a>&nbsp;
-      <a href="https://vitejs.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="40" height="40" /></a>&nbsp;
-      <a href="https://tailwindcss.com/" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="40" height="40" /></a>&nbsp;
-      <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="40" height="40" /></a>&nbsp;
-      <a href="https://threejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" width="40" height="40" /></a>
-    </td>
+    <td align="center">Python</td>
+    <td align="center">JavaScript</td>
+    <td align="center">TypeScript</td>
+    <td align="center">Java</td>
+    <td align="center">HTML5</td>
+    <td align="center">CSS3</td>
+  </tr>
+</table>
+
+> **Libraries &amp; Frameworks**
+<table align="center">
+  <tr>
+    <td align="center" width="108"><a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="36" height="36" alt="React" /></a></td>
+    <td align="center" width="108"><a href="https://vitejs.dev/"><img src="https://skillicons.dev/icons?i=vite" width="36" height="36" alt="Vite" /></a></td>
+    <td align="center" width="108"><a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="36" height="36" alt="Tailwind CSS" /></a></td>
+    <td align="center" width="108"><a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36" alt="Node.js" /></a></td>
+    <td align="center" width="108"><a href="https://threejs.org/"><img src="https://skillicons.dev/icons?i=threejs" width="36" height="36" alt="Three.js" /></a></td>
   </tr>
   <tr>
-    <td align="center"><strong>AI / ML &amp; Databases</strong></td>
-    <td align="left">
-      <a href="https://scikit-learn.org/" target="_blank"><img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" width="40" height="40" /></a>&nbsp;
-      <a href="https://www.postgresql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="40" height="40" /></a>&nbsp;
-      <a href="https://www.sqlite.org/" target="_blank"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" width="40" height="40" /></a>
-    </td>
+    <td align="center">React</td>
+    <td align="center">Vite</td>
+    <td align="center">Tailwind CSS</td>
+    <td align="center">Node.js</td>
+    <td align="center">Three.js</td>
+  </tr>
+</table>
+
+> **AI / ML &amp; Databases**
+<table align="center">
+  <tr>
+    <td align="center" width="140"><a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" width="36" height="36" alt="scikit-learn" /></a></td>
+    <td align="center" width="140"><a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="36" height="36" alt="PostgreSQL" /></a></td>
+    <td align="center" width="140"><a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" width="36" height="36" alt="SQLite" /></a></td>
   </tr>
   <tr>
-    <td align="center"><strong>Dev Tools &amp; Deploy</strong></td>
-    <td align="left">
-      <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40" /></a>&nbsp;
-      <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" /></a>&nbsp;
-      <a href="https://www.docker.com/" target="_blank"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="40" height="40" /></a>&nbsp;
-      <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="40" height="40" /></a>&nbsp;
-      <a href="https://www.jetbrains.com/pycharm/" target="_blank"><img src="https://skillicons.dev/icons?i=pycharm" alt="PyCharm" width="40" height="40" /></a>
-    </td>
+    <td align="center">scikit-learn</td>
+    <td align="center">PostgreSQL</td>
+    <td align="center">SQLite</td>
+  </tr>
+</table>
+
+> **Developer Tools**
+<table align="center">
+  <tr>
+    <td align="center" width="108"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="36" height="36" alt="Git" /></a></td>
+    <td align="center" width="108"><a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="36" height="36" alt="GitHub" /></a></td>
+    <td align="center" width="108"><a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="36" height="36" alt="Docker" /></a></td>
+    <td align="center" width="108"><a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="36" height="36" alt="VS Code" /></a></td>
+    <td align="center" width="108"><a href="https://www.jetbrains.com/pycharm/"><img src="https://skillicons.dev/icons?i=pycharm" width="36" height="36" alt="PyCharm" /></a></td>
+  </tr>
+  <tr>
+    <td align="center">Git</td>
+    <td align="center">GitHub</td>
+    <td align="center">Docker</td>
+    <td align="center">VS Code</td>
+    <td align="center">PyCharm</td>
   </tr>
 </table>
 
 ---
 
-<h2 align="center">&lt; featured_repos &gt;</h2>
+<h2 align="center">&lt; repos &gt;</h2>
 
 <table align="center">
   <tr>
@@ -118,8 +137,9 @@ GOAL     : Building end-to-end AI/ML systems and high-craft full-stack web apps.
   </tr>
 </table>
 
-- **[Student-Placement-Prediction](https://github.com/parthapratimdutta346/Student-Placement-Prediction)** — End-to-end ML pipeline using XGBoost and scikit-learn preprocessing to predict student placement and academic performance.
-- **[Streamlit-app](https://github.com/parthapratimdutta346/Streamlit-app)** — Interactive Streamlit web app (*Student Outcome Predictor*) serving trained XGBoost predictions.
+<p align="center">
+  Also check out: <a href="https://github.com/parthapratimdutta346/Student-Placement-Prediction"><strong>Student-Placement-Prediction</strong></a> · <a href="https://github.com/parthapratimdutta346/Streamlit-app"><strong>Streamlit-app</strong></a>
+</p>
 
 ---
 
