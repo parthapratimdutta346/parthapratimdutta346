@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/parthapratimdutta346">
-    <img src="./assets/banner.jpg" alt="Partha Pratim Dutta - Full-Stack & AI/ML Developer" width="100%" />
+    <img src="./assets/banner.gif" alt="Partha Pratim Dutta - 3 AM Lofi Coding & AI/ML Workspace" width="100%" />
   </a>
 </p>
 
